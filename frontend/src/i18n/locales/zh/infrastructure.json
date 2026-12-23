@@ -1,0 +1,264 @@
+{
+  "page": {
+    "view": "视图",
+    "views": {
+      "cabling": "布线",
+      "logical": "逻辑",
+      "path": "路径",
+      "sheet": "图纸"
+    },
+    "exports": {
+      "png-light": "PNG · 浅色",
+      "png-dark": "PNG · 深色",
+      "svg-light": "SVG · 浅色",
+      "svg-dark": "SVG · 深色",
+      "excalidraw": ".excalidraw 文件"
+    },
+    "canvasTheme": "画布主题",
+    "canvasThemes": {
+      "app": "画布：跟随应用主题",
+      "light": "画布：浅色",
+      "dark": "画布：深色"
+    },
+    "sheetAlwaysLight": "图纸用于打印，始终为浅色",
+    "exportDrawing": "导出绘图",
+    "export": "导出",
+    "exportAs": "导出为",
+    "pathOfAHost": "主机的路径",
+    "findHost": "查找主机",
+    "allSites": "所有站点",
+    "sheetHint": "所有已记录地址的 A4 列表，可打印并放在机柜旁",
+    "drawingHint": "只读，根据清单绘制 · 点击名称即可打开",
+    "answer": {
+      "address": "地址",
+      "network": "网络",
+      "gateway": "网关",
+      "hops": "到 Internet 的跳数",
+      "vmOn": "{{node}} 上的 VM。"
+    },
+    "loadFailed": "无法加载清单",
+    "pickHost": "选择主机",
+    "pickHostHint": "此处绘制其到 Internet 的路径：线缆、途经的每台交换机、路由器、WAN。"
+  },
+  "canvas": {
+    "pngTooLarge": "绘图过大，无法导出为 PNG。",
+    "loadFailed": "无法加载绘图",
+    "loadFailedHint": "绘图工具需联网下载，之后也可离线使用。恢复联网后请重试。"
+  },
+  "scene": {
+    "internet": "Internet",
+    "madeWith": "由 IPMaze {{version}} 生成 · {{url}}",
+    "madeWithNoVersion": "由 IPMaze 生成 · {{url}}",
+    "fromInventory": "{{facts}} · 只读，来自清单",
+    "nothingYet": "此处尚未记录任何内容。",
+    "siteVpn": "站点 VPN",
+    "siteVpnIps": "站点 VPN\n{{ips}}",
+    "siteVpns_one": "{{count}} 个站点 VPN",
+    "siteVpns_other": "{{count}} 个站点 VPN",
+    "noVlan": "无 VLAN",
+    "cablingTitle": "基础设施 · 布线",
+    "logicalTitle": "基础设施 · 逻辑",
+    "applianceKind": {
+      "router": "路由器",
+      "switch": "交换机",
+      "ap": "接入点"
+    },
+    "hostKind": {
+      "physical": "物理",
+      "virtual": "虚拟"
+    },
+    "meshes_one": "{{count}} 个 mesh",
+    "meshes_other": "{{count}} 个 mesh"
+  },
+  "cabling": {
+    "portPrefix": "p",
+    "portsInUse": "{{used}}/{{total}} 个端口已占用",
+    "panelAsDrawn": "按其页面所绘制的面板",
+    "notCabled": "未连线",
+    "wifiHead": "Wi-Fi {{ssids}} · {{n}}",
+    "alsoVia": "也经由 {{aps}}",
+    "roamsAcross": "{{ssid}} · 在 {{aps}} 间漫游",
+    "onWifi": "位于 Wi-Fi {{ssid}} · {{ap}}",
+    "noApRecorded": "未记录 AP",
+    "noCable": "未记录线缆",
+    "vmsNodeNotDrawn": "节点未在此绘制的 VM",
+    "cables_one": "{{count}} 条线缆",
+    "cables_other": "{{count}} 条线缆",
+    "summary_one": "{{appliances}} · {{hosts}} — {{count}} 条已连线，使用 {{cables}}",
+    "summary_other": "{{appliances}} · {{hosts}} — {{count}} 条已连线，使用 {{cables}}",
+    "summaryMulti_one": "{{appliances}} · {{hosts}} — {{count}} 条已连线，使用 {{cables}}（其中 {{multi}} 个有多条）",
+    "summaryMulti_other": "{{appliances}} · {{hosts}} — {{count}} 条已连线，使用 {{cables}}（其中 {{multi}} 个有多条）",
+    "legend": {
+      "toHost": "连接到主机",
+      "toAppliance": "连接到设备",
+      "free": "空闲",
+      "poe": "PoE",
+      "lag": "LAG",
+      "wan": "WAN",
+      "link": "设备 ⇄ 设备",
+      "linkLag": "设备 ⇄ 设备，LAG"
+    }
+  },
+  "logical": {
+    "gw": "网关 {{gw}}",
+    "routedHere": "在此路由的网络",
+    "routerNotRecorded": "未记录路由器",
+    "noRouterRecorded": "未记录路由器",
+    "notCabledToRouter": "未连线到路由器"
+  },
+  "path": {
+    "noAddress": "无地址",
+    "dhcpOn": "DHCP · {{subnet}}",
+    "note": {
+      "nodeUnknown": "其当前节点未知，因此没有可追踪的线缆",
+      "noCable": "未记录其线缆，因此没有可绘制的路径",
+      "independent_one": "{{count}} 条独立路径",
+      "independent_other": "{{count}} 条独立路径",
+      "independentMeet_one": "{{count}} 条独立路径，它们在 {{name}} 汇合",
+      "independentMeet_other": "{{count}} 条独立路径，它们在 {{name}} 汇合",
+      "chainBond": "{{chain}}，由 {{members}} 组成的 bond",
+      "through": "经由 {{chain}}",
+      "throughShare_one": "经由 {{chain}}，其 {{count}} 条线缆中的 {{n}} 条",
+      "throughShare_other": "经由 {{chain}}，其 {{count}} 条线缆中的 {{n}} 条",
+      "throughShareNode_one": "经由 {{chain}}，其节点的 {{count}} 条线缆中的 {{n}} 条",
+      "throughShareNode_other": "经由 {{chain}}，其节点的 {{count}} 条线缆中的 {{n}} 条",
+      "links_one": "来自它的 {{count}} 条链路",
+      "links_other": "来自它的 {{count}} 条链路",
+      "linksNode_one": "来自其节点的 {{count}} 条链路",
+      "linksNode_other": "来自其节点的 {{count}} 条链路",
+      "linksBond_one": "来自它的 {{count}} 条链路（bond）",
+      "linksBond_other": "来自它的 {{count}} 条链路（bond）",
+      "linksNodeBond_one": "来自其节点的 {{count}} 条链路（bond）",
+      "linksNodeBond_other": "来自其节点的 {{count}} 条链路（bond）",
+      "whichCarries": "未记录哪一条承载该地址",
+      "noRouterBeyond": "未记录其后的路由器",
+      "end": "{{text}}。",
+      "airJoins_one": "在 Wi-Fi {{ssid}} 上，接入 {{aps}}",
+      "airJoins_other": "在 Wi-Fi {{ssid}} 上，接入 {{aps}}",
+      "airAny_one": "在 Wi-Fi {{ssid}} 上，经由 {{aps}}，此处唯一广播该 SSID 的接入点",
+      "airAny_other": "在 Wi-Fi {{ssid}} 上，经由 {{aps}} 中的任意一个",
+      "airNoAp": "在 Wi-Fi {{ssid}} 上，但未记录此处有接入点广播它",
+      "meetAt": "它们在 {{name}} 汇合"
+    },
+    "physicalNode": "物理 · 其运行的节点",
+    "via": "经由 ",
+    "nodeCables_one": "{{count}} 条线缆：",
+    "nodeCables_other": "{{count}} 条线缆：",
+    "noneRecorded": "未记录",
+    "nics": "网卡：",
+    "portsOnPath": "此路径上的端口：",
+    "gateway": "网关 {{gw}}",
+    "gatewayVlan": "网关 {{gw}} · VLAN {{vlan}}",
+    "offPath": "{{cable}} · 不在此路径上",
+    "bondLinks_one": "bond · {{count}} 条链路",
+    "bondLinks_other": "bond · {{count}} 条链路",
+    "lagLinks_one": "LAG · {{count}} 条链路",
+    "lagLinks_other": "LAG · {{count}} 条链路",
+    "links_one": "{{count}} 条链路",
+    "links_other": "{{count}} 条链路",
+    "toProvider": "至提供商",
+    "overTheAir": "无线",
+    "title": "{{host}} 的路径"
+  },
+  "sheet": {
+    "onTheSheet": "在打印页上",
+    "options": {
+      "vms": {
+        "label": "虚拟机",
+        "hint": "与其运行的节点一同列出"
+      },
+      "vips": {
+        "label": "VIP",
+        "hint": "浮动地址及其集群"
+      },
+      "dhcp": {
+        "label": "DHCP 客户端",
+        "hint": "仅列名称：其地址由 DHCP 服务器管理"
+      },
+      "mac": {
+        "label": "MAC 地址",
+        "hint": "用于重建 DHCP 预留。墙上的打印页是公开的"
+      }
+    },
+    "summary_one": "<mono>{{count}}</mono> 页 A4 · 按网络、按地址顺序列出 <mono>{{rows}}</mono> 个地址。在打印对话框中选择 A4 并设置无边距",
+    "summary_other": "<mono>{{count}}</mono> 页 A4 · 按网络、按地址顺序列出 <mono>{{rows}}</mono> 个地址。在打印对话框中选择 A4 并设置无边距",
+    "loadFailed": "无法加载地址",
+    "noNetworks": "此处没有网络",
+    "noNetworksHint": "打印页列出站点各网络的地址",
+    "heading_one": "IP 地址 · {{count}} 个网络",
+    "heading_other": "IP 地址 · {{count}} 个网络",
+    "headingCont_one": "IP 地址 · {{count}} 个网络 · 续",
+    "headingCont_other": "IP 地址 · {{count}} 个网络 · 续",
+    "printed": "打印于 <b>{{date}}</b>",
+    "pageOf": "第 {{n}} 页，共 {{of}} 页",
+    "scan": "扫码打开站点 →",
+    "cont": "续",
+    "tags": {
+      "GW": "GW",
+      "RTR": "RTR",
+      "SW": "SW",
+      "AP": "AP",
+      "VIP": "VIP",
+      "VM": "VM",
+      "RES": "RES"
+    },
+    "legend": {
+      "GW": "网关",
+      "RTR": "路由器",
+      "SW": "交换机",
+      "AP": "接入点",
+      "VIP": "浮动",
+      "VM": "虚拟机",
+      "RES": "已预留"
+    },
+    "strip": {
+      "routers_one": "路由器",
+      "routers_other": "路由器",
+      "gateways_one": "网关",
+      "gateways_other": "网关",
+      "dns": "DNS",
+      "noRouter": "未记录路由器",
+      "wayOut": "出口",
+      "nothing": "未记录公网地址、路由器、网关或 DNS",
+      "open": "开放",
+      "ghz": "{{bands}} GHz",
+      "speed": "{{down}} ↓ / {{up}} ↑ Mbit/s",
+      "meshes_one": "Mesh",
+      "meshes_other": "Mesh"
+    },
+    "net": {
+      "gw": "gw <b>{{gw}}</b>",
+      "noGateway": "无网关",
+      "dns": "DNS {{list}}",
+      "dhcp": "DHCP {{from}}–{{to}}",
+      "wifi": "Wi-Fi <b>{{ssid}}</b>",
+      "noAddress": "未记录地址"
+    },
+    "rows": {
+      "gateway": "网关",
+      "reserved": "已预留",
+      "on": "位于 {{node}}",
+      "aNode": "一个节点",
+      "anyOf_one": "{{count}} 个节点中的任意一个",
+      "anyOf_other": "{{count}} 个节点中的任意一个",
+      "wifi": "Wi-Fi {{conn}}"
+    },
+    "onDhcp": "DHCP 上 · {{n}}"
+  },
+  "printLabel": {
+    "title": "打印标签",
+    "size": "标签尺寸",
+    "sizeLine": "{{w}} × {{h}} mm · {{hint}}",
+    "sizeHints": {
+      "brother": "Brother QL 模切",
+      "dymo": "Dymo"
+    },
+    "onLabel": "标签上",
+    "qr": "指向此页面的二维码",
+    "help": "由浏览器打印：在打印对话框中选择标签打印机和此尺寸。二维码可打开此页面。"
+  },
+  "mesh": {
+    "noRouter": "未记录路由器",
+    "exposes": "通告"
+  }
+}

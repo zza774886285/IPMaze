@@ -118,3 +118,4 @@ CLAUDE.local.md
 
 # Schemathesis cache and reports (.github/api-contract/run.sh)
 .schemathesis/
+tools/zh-translate/.cache.json

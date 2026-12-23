@@ -1,0 +1,374 @@
+{
+  "port": {
+    "name": "端口 {{n}}",
+    "nameInline": "端口 {{n}}",
+    "mediaIndexed": "{{media}} {{n}}",
+    "unnumbered": "未编号端口",
+    "unnumberedInline": "未编号端口",
+    "unnumberedIndexed": "未编号端口 {{n}}",
+    "unnumberedIndexedInline": "未编号端口 {{n}}"
+  },
+  "layout": {
+    "problem": {
+      "empty": "至少添加一个块，或重置为默认布局。",
+      "range": "块 {{n}}：端口范围为 0 到 65535。",
+      "max": "面板最多容纳 {{max}} 个端口。",
+      "allHoles": "块 {{n}} 只有空位：请改为删除该块。",
+      "printedTwice": "编号 {{n}} 被两个端口使用。"
+    },
+    "presets": {
+      "default": {
+        "label": "两行",
+        "hint": "奇数在上 · 默认"
+      },
+      "blocks12": {
+        "label": "每块 12 个",
+        "hint": "6 × 2，每 12 个一个间隔"
+      },
+      "blocks8": {
+        "label": "每块 8 个",
+        "hint": "4 × 2，每 8 个一个间隔"
+      },
+      "single": {
+        "label": "单行",
+        "hint": "1 → N 从左到右"
+      }
+    },
+    "itsBond": "其 bond",
+    "consequence": {
+      "cabledBond": "{{name}} 已连线到 {{peer}}，将被断开连接；它将离开 bond {{bond}}。",
+      "cabled": "{{name}} 已连线到 {{peer}}，将被断开连接。",
+      "bond": "{{name}} 位于 bond {{bond}} 中，将离开它。"
+    },
+    "status": {
+      "new": "新增 {{n}} 个",
+      "removed": "移除 {{n}} 个"
+    },
+    "title": "面板布局",
+    "noPortsYet": "尚无端口",
+    "preview": "预览",
+    "emptyPreview": "尚无端口。请在下方选择数量与起始点，或添加一个块。",
+    "scroll": "滚动 →",
+    "deletedOnSave": "已移除或未归入任何块，保存时删除：<mono>{{names}}</mono>。",
+    "dashedNew": "虚线端口为新增端口：保存时创建。",
+    "editHint": "点击端口可移动或移除。将其拖到另一个端口上可交换位置，拖到某个端口侧边可插入到该位置。",
+    "splitHint": "指向两列之间并点击 +，在该处开始一个新块。",
+    "startFrom": "起始于",
+    "clientPorts": "客户端端口",
+    "ports": "端口",
+    "numberOfPorts": "端口数量",
+    "blocks": "块，从左到右",
+    "addBlock": "添加块",
+    "block": {
+      "count": "块 {{n}} 端口",
+      "portsUnit_one": "端口",
+      "portsUnit_other": "端口",
+      "empty_one": "· {{count}} 个空位",
+      "empty_other": "· {{count}} 个空位",
+      "numbersCaption": "编号",
+      "numbers": "块 {{n}} 编号",
+      "numbersFrom": "起始",
+      "numbersNone": "无",
+      "numbersCustom": "自定义",
+      "numbersStart": "块 {{n}} 首个编号",
+      "rows": "块 {{n}} 行数",
+      "oneRow": "1 行",
+      "twoRows": "2 行",
+      "sits": "块 {{n}} 位置",
+      "top": "顶部",
+      "middle": "中部",
+      "bottom": "底部",
+      "numbering": "块 {{n}} 编号方式",
+      "oneOverTwo": "1 在上 2 在下",
+      "twoOverOne": "2 在上 1 在下",
+      "oneToN": "1 → N",
+      "gapAfter": "后留缺口",
+      "remove": "移除块 {{n}}",
+      "newRanges": "新增 <mono>{{ranges}}</mono>",
+      "newCount_one": "{{count}} 个新增",
+      "newCount_other": "{{count}} 个新增",
+      "newSpeed": "块 {{n}} 新增端口速率",
+      "newMedia": "块 {{n}} 新增端口介质",
+      "newPoe": "块 {{n}} 新增端口 PoE"
+    },
+    "noBlock": "暂无块：添加一个，或从预设开始。",
+    "help": "块是并排的端口组，从左到右排列。数量在保存时增加或移除端口；编号是设备上印刷的数字，单个端口的编号可在“编辑端口”中修正。",
+    "reset": "重置<wide>为默认</wide>",
+    "save": "保存布局",
+    "confirm": {
+      "title_one": "删除 {{count}} 个端口？",
+      "title_other": "删除 {{count}} 个端口？",
+      "body": "已移除或不在任何块中，因此本次保存将删除 <mono>{{names}}</mono>。",
+      "ok": "保存并删除"
+    },
+    "selection": {
+      "left": "左移",
+      "right": "向右移动",
+      "remove": "移除端口",
+      "restore": "恢复端口",
+      "removePlace": "移除空位",
+      "hole": "空位 {{n}}",
+      "holeUnnumbered": "空位",
+      "cantRemove": "无法移除：{{why}}",
+      "cabled": "已连线",
+      "bonded": "位于 bond 中",
+      "uplink": "位于 Internet 线路上"
+    }
+  },
+  "kind": {
+    "router": "路由器",
+    "switch": "交换机",
+    "ap": "AP"
+  },
+  "kindPlural": {
+    "router": "路由器",
+    "switch": "交换机",
+    "ap": "AP"
+  },
+  "syncedFrom": "同步自 {{source}}",
+  "address": {
+    "dhcp": "由 DHCP 分配的地址",
+    "none": "无地址"
+  },
+  "card": {
+    "noManagementIp": "无管理 IP",
+    "unmanaged": "未受管",
+    "broadcastsNothing": "未记录任何广播",
+    "uplinkTo": "uplink → {{peer}}",
+    "uplinkToMarkup": "uplink → <mono>{{peer}}</mono>",
+    "uplinkNotConnected": "uplink 未连接",
+    "portsInUse": "<mono>{{used}}/{{total}}</mono> 个端口已占用"
+  },
+  "panel": {
+    "up": "UP",
+    "tipNew": "新建：保存时创建",
+    "lag": "LAG {{name}}",
+    "aria": {
+      "new": "{{spec}}：新建，保存时创建",
+      "connected": "{{spec}}：已连接到 {{peer}}",
+      "connectedAddr": "{{spec}}：已连接到 {{peer}}，{{addr}}",
+      "free": "{{spec}}：空闲",
+      "line": "{{spec}}：Internet 线路，{{line}}",
+      "hole": "空位 {{n}}",
+      "holeUnnumbered": "空位"
+    },
+    "noPorts": "未记录端口",
+    "splitAfter": "在 {{name}} 之后拆分地址块",
+    "gapAfter": "{{name}} 之后的缺口"
+  },
+  "legend": {
+    "toHost": "到主机",
+    "toAppliance": "连接到设备",
+    "free": "空闲",
+    "toInternet": "连接到互联网"
+  },
+  "inspector": {
+    "free": "空闲",
+    "primary": "主",
+    "editBond": "编辑 bond",
+    "connectBond": "连接 bond",
+    "deleteBond": "删除 bond",
+    "empty": "将鼠标指向端口可查看所插线缆。",
+    "emptyHint": "点击可在此打开；按住 Shift 点击更多端口可将其绑定。",
+    "closePort": "关闭端口",
+    "media": "介质",
+    "yes": "是",
+    "no": "否",
+    "connectedTo": "连接到",
+    "freeLine": "空闲。",
+    "onLineNoCable": "在其互联网线路上：未记录到与调制解调器的线缆。",
+    "editPort": "编辑端口",
+    "uplink": "互联网线路"
+  },
+  "selection": {
+    "aBond": "一个 bond",
+    "title_one": "已选择 {{count}} 个端口",
+    "title_other": "已选择 {{count}} 个端口",
+    "clear": "清除选择",
+    "unselect": "取消选择 {{port}}",
+    "alreadyIn": "{{port}} 已在 {{bond}} 中",
+    "oneBond": "{{list}}。一个端口最多属于一个 bond。",
+    "order": "按此顺序：第一个是主备 bond 的主端口。",
+    "bond_one": "绑定 {{count}} 个端口",
+    "bond_other": "绑定 {{count}} 个端口"
+  },
+  "preview": {
+    "emptyHost": "暂无连接。连接接口或创建 bond 以查看预览。",
+    "emptyAppliance": "暂无连接。连接端口或创建 bond 以查看预览。",
+    "aria": "连接预览",
+    "kind": {
+      "host": "主机",
+      "appliance": "设备"
+    },
+    "otherInterfaces_one": "+ {{count}} 个其他接口（未连接）",
+    "otherInterfaces_other": "+ {{count}} 个其他接口（未连接）",
+    "otherPorts_one": "+ {{count}} 个其他端口（未连接）",
+    "otherPorts_other": "+ {{count}} 个其他端口（未连接）"
+  },
+  "connect": {
+    "hostFallback": "主机",
+    "title": "连接端口",
+    "to": "连接到",
+    "hostInterface": "主机接口",
+    "appliancePort": "设备端口",
+    "selectInterface": "选择主机接口",
+    "noFreeInterfaces": "无空闲接口",
+    "kind": {
+      "router": "路由器",
+      "switch": "交换机",
+      "ap": "接入点"
+    },
+    "selectAppliance": "选择设备",
+    "noOtherAppliances": "无其他设备",
+    "selectPort": "选择端口",
+    "noFreePorts": "此设备上无空闲端口",
+    "hiddenNote": "已连接的端口和接口已隐藏。",
+    "onlySite": "仅列出 {{site}}：一根线缆连接同一站点的两个对象。"
+  },
+  "role": {
+    "access": "接入",
+    "uplink": "Uplink",
+    "wan": "WAN",
+    "mgmt": "管理"
+  },
+  "portForm": {
+    "max120": "最多 120 个字符",
+    "number": "编号",
+    "numberIntrinsic": "内置于接入点。",
+    "numberHint": "与设备上印制的相同。若端口无编号则留空。",
+    "numberTaken": "此设备的另一个端口已使用编号 {{n}}",
+    "numberInvalid": "0 到 65535 之间的整数。",
+    "optional": "（可选）",
+    "speed": "速率",
+    "poeCopperOnly": "PoE · 仅铜缆",
+    "saveChanges": "保存更改",
+    "uplink": {
+      "title": "互联网线路",
+      "record": "记录其线路",
+      "none": "此 WAN 端口未记录线路。",
+      "kind": "线路",
+      "role": "部件",
+      "carrier": "运营商",
+      "address": "公网地址",
+      "download": "下载",
+      "upload": "上传",
+      "hint": "提供商、其固定公网地址（IP 或子网）以及套餐。站点自身的公网地址和套餐仍为主线路。"
+    }
+  },
+  "form": {
+    "nameRequired": "名称为必填项",
+    "max500": "最多 500 个字符",
+    "siteRequired": "站点为必填项",
+    "max45": "最多 45 个字符",
+    "macInvalid": "必须是有效的 MAC 地址",
+    "lostMgmtNetwork": "管理网络 · {{subnet}}",
+    "conflict": "已存在同名设备。",
+    "editTitle": "编辑设备",
+    "newTitle": "新建设备",
+    "newContext": "位于一个站点的路由器、交换机或接入点",
+    "identity": "标识",
+    "type": "类型",
+    "applianceType": "设备类型",
+    "kind": {
+      "router": "路由器",
+      "switch": "交换机",
+      "ap": "接入点"
+    },
+    "selectSite": "选择站点",
+    "noSites": "尚无站点 — 请先创建一个",
+    "management": "管理",
+    "managed": {
+      "label": "受管",
+      "hint": "它有管理地址。关闭表示非受管设备，没有可用于访问的 IP。"
+    },
+    "managementIp": "管理 IP",
+    "managementMac": "管理 MAC",
+    "managementNetwork": "管理网络",
+    "noManagementNetwork": "无管理网络",
+    "noNetworks": "尚无网络",
+    "networksBroadcast": "广播网络",
+    "optionalMany": "（可选，选择一个或多个）",
+    "wifiNetworks": "Wi-Fi 网络",
+    "addWifi": "添加 Wi-Fi…",
+    "noWifis": "尚无 Wi-Fi 网络",
+    "portsNext": "接下来是端口。",
+    "portsNextBody": "创建后会打开其面板布局：你在那里绘制的块将成为它的端口。",
+    "apUplinkBuiltIn": "接入点的 uplink 为内置。",
+    "editedOnPage": "端口、线缆和 bond 在设备页面上编辑。",
+    "editLayout": "编辑布局",
+    "create": "创建设备"
+  },
+  "list": {
+    "loadError": "无法加载设备",
+    "emptyTitle": "尚无设备",
+    "emptyBody": "路由器、交换机和接入点，以及它们的端口和所连接的线缆。",
+    "add": "添加设备",
+    "filterSite": "按站点筛选",
+    "allSites": "所有站点",
+    "kind": "类型",
+    "pluralNoun": "设备",
+    "noMatchHint": "没有符合这些筛选条件的结果。",
+    "clearFilters": "清除筛选"
+  },
+  "detail": {
+    "pinnedHere": "固定在此处",
+    "anyAp": "任意 AP",
+    "loadError": "无法加载此设备",
+    "applianceFallback": "设备",
+    "printLabel": "打印标签",
+    "count": {
+      "ssids_one": "SSID",
+      "ssids_other": "SSID",
+      "wifiClients_one": "Wi-Fi 客户端",
+      "wifiClients_other": "Wi-Fi 客户端",
+      "portsInUse": "使用中的端口",
+      "toHosts": "至主机",
+      "toAppliances": "至设备",
+      "internetLines_one": "互联网线路",
+      "internetLines_other": "互联网线路"
+    },
+    "answer": {
+      "ssidCount_one": "{{count}} 个 SSID",
+      "ssidCount_other": "{{count}} 个 SSID",
+      "clientCount_one": "{{count}} 个已记录客户端",
+      "clientCount_other": "{{count}} 个已记录客户端",
+      "apUplinked": "广播 {{ssids}}，上行连接至 <b>{{peer}}</b>。",
+      "apNoUplink": "广播 {{ssids}}，上行链路未连接。",
+      "apClientsUplinked": "向 {{clients}} 广播 {{ssids}}，上行连接至 <b>{{peer}}</b>。",
+      "apClientsNoUplink": "向 {{clients}} 广播 {{ssids}}，上行链路未连接。",
+      "ports": "{{ports}} 个端口中有 {{used}} 个使用中。",
+      "portsUplinked": "{{ports}} 个端口中有 {{used}} 个使用中，上行连接至 <b>{{peer}}</b>。",
+      "portsManaged": "{{ports}} 个端口中有 {{used}} 个使用中，管理 IP 为 <mono>{{ip}}</mono>。",
+      "portsUplinkedManaged": "{{ports}} 个端口中有 {{used}} 个使用中，上行连接至 <b>{{peer}}</b>，管理 IP 为 <mono>{{ip}}</mono>。",
+      "online": "通过 <b>{{main}}</b> 在线。",
+      "onlineFailover": "通过 <b>{{main}}</b> 在线，<b>{{failover}}</b> 作为故障转移。"
+    },
+    "frontPanel": "面板",
+    "frontPanelHint": "{{ports}} · 指向任一端口查看所插设备",
+    "selectPorts": "选择端口",
+    "noPorts": "暂无端口。绘制面板：其中的区块即为端口，保存时创建。",
+    "free": "空闲：<mono>{{ranges}}</mono>",
+    "noHost": "未插入主机。",
+    "notConnected": "未连接。",
+    "none": "无。",
+    "broadcasts": "广播",
+    "noWifi": "未记录 Wi-Fi。请在编辑中选择。",
+    "wifiClients": "Wi-Fi 客户端",
+    "noClients": "未记录客户端。请在主机页面将主机接口连接到其某个 Wi-Fi。",
+    "printExtra": "型号与描述",
+    "bondDelete": {
+      "title": "删除 bond <mono>{{name}}</mono>？",
+      "body": "其 {{ports}} 将被取消分组。其上的线缆保留。",
+      "bodyUnknown": "其端口将被取消分组。其上的线缆保留。"
+    },
+    "disconnect": {
+      "title": "断开 {{port}}？",
+      "body": "通往 <mono>{{peer}}</mono> 的线缆将被移除。两端保留，仅链路断开。"
+    },
+    "delete": {
+      "title": "删除 <mono>{{name}}</mono>？",
+      "body": "其端口及插入其中的所有线缆都将被移除；另一端的主机保留。此操作无法撤销。",
+      "ok": "删除设备"
+    }
+  }
+}

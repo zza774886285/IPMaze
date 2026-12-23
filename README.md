@@ -110,3 +110,21 @@ Bundled third-party components — the libraries and fonts of the web app, the
 API's Python packages, the integrations' tools (the speedtest agent ships
 `librespeed-cli`, LGPL-3.0, and downloads Ookla's CLI only if you ask for it)
 — keep their own licences: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## This fork (简体中文)
+
+This fork of [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) adds a
+Simplified Chinese catalog for personal use:
+
+- `frontend/src/i18n/locales/zh/` — all 18 namespaces, same keys as English;
+  produced by `tools/zh-translate/translate.py` (re-run it after merging
+  upstream: it only translates keys that are still missing).
+- `zh` added to `LANGUAGES` / `LANGUAGE_NAMES` (`frontend/src/i18n/index.ts`),
+  `UI_LANGUAGES` (`backend/models.py`) and `dateLocale.ts` (`zhCN`).
+- `zh-image.yml` builds the single image on every push to `main` and pushes it
+  to `ghcr.io/zza774886285/ipmaze:zh` (the upstream `release.yml` is disabled
+  in this fork: it creates tags and releases on every push).
+
+Keeping up with upstream: `git fetch upstream && git merge upstream/main`.
+Conflicts, if any, land on the language lists above; the translation only
+falls back to English for new keys until `translate.py` is run again.

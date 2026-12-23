@@ -1,0 +1,532 @@
+{
+  "roles": {
+    "server": {
+      "label": "服务器",
+      "group": "服务器",
+      "hint": "运行服务：虚拟化管理节点、设备盒或通用主机"
+    },
+    "storage": {
+      "label": "存储",
+      "group": "存储",
+      "hint": "NAS 或存储阵列"
+    },
+    "power": {
+      "label": "电源",
+      "group": "电源",
+      "hint": "UPS 或 PDU"
+    },
+    "workstation": {
+      "label": "工作站",
+      "group": "工作站",
+      "hint": "台式机或笔记本电脑"
+    },
+    "printer": {
+      "label": "打印机",
+      "group": "打印机",
+      "hint": "打印机或扫描仪"
+    },
+    "media": {
+      "label": "媒体",
+      "group": "媒体",
+      "hint": "电视、串流设备或音箱"
+    },
+    "surveillance": {
+      "label": "监控",
+      "group": "监控",
+      "hint": "摄像头、NVR 或门铃"
+    },
+    "smart_home": {
+      "label": "智能家居",
+      "group": "智能家居",
+      "hint": "插座、开关、传感器或 bridge"
+    },
+    "mobile": {
+      "label": "移动设备",
+      "group": "移动设备",
+      "hint": "手机或平板"
+    },
+    "other": {
+      "label": "其他",
+      "group": "其他",
+      "hint": "其他任何设备"
+    }
+  },
+  "iface": {
+    "nic": "NIC",
+    "nicMac": "NIC {{mac}}",
+    "anyAp": "任意 AP"
+  },
+  "tree": {
+    "unplaced": "未放置",
+    "standalone": "独立",
+    "roleNotSet": "未设置",
+    "anyOf": "{{nodes}} 中的任意一个",
+    "unknownSite": "未知站点",
+    "allHosts": "所有主机",
+    "noDerivedSite": "无派生站点",
+    "noCluster": "无集群",
+    "nodeSubHa": "{{vms}} · +{{failover}} HA",
+    "currentNodeUnknown": "当前节点未知",
+    "nodeNotShown": "未显示节点",
+    "notOnHypervisor": "不在虚拟化平台上"
+  },
+  "bits": {
+    "kind": {
+      "physical": "物理",
+      "virtual": "虚拟"
+    },
+    "kindWord": {
+      "physical": "物理",
+      "virtual": "虚拟"
+    },
+    "mirroredBy": "由 {{source}} 镜像",
+    "runsOnNodesOf": "运行在 {{cluster}} 的节点上",
+    "runsOnNodesOfSr": "<sr>运行在 </sr>{{cluster}} 的节点上",
+    "noInterfaces": "无接口",
+    "runsOn": {
+      "placed_one": "此处部署了 {{count}} 台 VM",
+      "placed_other": "此处部署了 {{count}} 台 VM",
+      "placedHa_one": "此处部署了 {{count}} 台 VM，另有 {{more}} 台可故障转移至此",
+      "placedHa_other": "此处部署了 {{count}} 台 VM，另有 {{more}} 台可故障转移至此",
+      "node_one": "节点 · {{count}} 台 VM",
+      "node_other": "节点 · {{count}} 台 VM",
+      "haMore": "· +{{n}} HA",
+      "unknownTitle": "当前节点未知 — 可用节点：{{names}}",
+      "anyOf": "{{n}} 个中的任意一个",
+      "unknownNode": "未知节点",
+      "haTitle": "HA — 可用节点：{{names}}",
+      "ha": "HA {{n}}"
+    }
+  },
+  "flat": {
+    "card": {
+      "site": "站点 · {{site}}"
+    },
+    "row": {
+      "copyHostname": "复制主机名",
+      "openNetworkOf": "打开 {{host}} 的网络",
+      "noNetwork": "无网络",
+      "noNetworkAria": "无可打开的网络",
+      "opening": "正在打开…",
+      "readOnly": "只读（viewer 角色）",
+      "unplacedTitle": "未部署 — 无推导站点"
+    },
+    "col": {
+      "hostname": "主机名",
+      "runsOn": "运行于"
+    },
+    "anyOfAgg": "{{vms}} · HA",
+    "empty": "没有可显示的主机。",
+    "legend": {
+      "mirrored": "由集成镜像同步",
+      "derived": "推导出的 hypervisor 集群"
+    }
+  },
+  "split": {
+    "detail": {
+      "physical_one": "{{count}} 台物理",
+      "physical_other": "{{count}} 台物理",
+      "networksSub": "其上有主机",
+      "dhcpSub": "由服务器租用",
+      "noAddress": "无地址",
+      "noAddressSub": "无 IP 且无 DHCP",
+      "static": "静态",
+      "staticSub": "其上记录了地址",
+      "openNetwork": "打开网络"
+    },
+    "nav": {
+      "aria": "站点与网络",
+      "closeSite": "关闭 {{site}}",
+      "openSite": "打开 {{site}}",
+      "noNetwork": "无网络"
+    }
+  },
+  "detail": {
+    "bonds": {
+      "title": "bond",
+      "noMembers": "无成员",
+      "primary": "主",
+      "noAddress": "无地址",
+      "bridgedBy": "由 {{names}} 桥接"
+    },
+    "actions": {
+      "connectAria": "连接 {{name}}",
+      "peerWifi": "Wi-Fi {{conn}}",
+      "fallbackHost": "主机",
+      "fallbackInterface": "接口",
+      "fallbackAppliance": "设备",
+      "disconnectAria": "将 {{name}} 与 {{peer}} 断开连接",
+      "detachAria": "将 {{name}} 从 {{host}} · {{iface}} 分离"
+    },
+    "neighbours": {
+      "title": "位于相同网络",
+      "count_one": "{{count}} 个邻居",
+      "count_other": "{{count}} 个邻居",
+      "more": "网络页面还有 +{{n}} 个"
+    },
+    "header": {
+      "copyHostname": "主机名",
+      "memberOf": "{{cluster}} 的成员",
+      "mirrored": "由 {{source}} 镜像：手动编辑将在下次同步时被覆盖。",
+      "mirroredId": "由 {{source}}（<mono>{{id}}</mono>）镜像：手动编辑将在下次同步时被覆盖。",
+      "printLabel": "打印标签",
+      "dismiss": "忽略"
+    },
+    "placement": {
+      "current": "当前",
+      "haUnknownTitle": "在 {{n}} 个节点上符合条件，当前节点未知",
+      "haTitle": "HA：在 {{n}} 个节点上符合条件",
+      "runsOnThisNode": "运行在此节点上",
+      "noVm": "目前没有已知的 VM 运行在此处。",
+      "canFailOver": "可故障转移至此",
+      "onNode": "位于 {{node}}",
+      "anotherNode": "另一个节点",
+      "nodeUnknown": "节点未知",
+      "title": "部署位置",
+      "nodesOf_one": "<chip/> 的节点",
+      "nodesOf_other": "<chip/> 的节点",
+      "eligibleNote": "符合条件集合是 HA 组所允许的范围；IPMaze 不会猜测当前运行该 VM 的节点——故障转移会使其失真。",
+      "loading": "正在加载部署位置"
+    }
+  },
+  "ifaceTable": {
+    "empty": "此主机未记录任何接口。",
+    "addressing": "地址配置",
+    "bondBridge": "bond / bridge",
+    "connectedTo": "连接到",
+    "cabledTo": "已连线至",
+    "vmBridges": "VM 桥接",
+    "actions": "操作"
+  },
+  "ifaceCells": {
+    "noName": "未记录接口名称",
+    "bond": "bond",
+    "bridge": "桥接",
+    "tagged": "已标记",
+    "addressing": {
+      "static": "静态",
+      "dhcp": "dhcp",
+      "none": "无"
+    },
+    "activeBackupTitle": "active-backup — 第一个为主",
+    "memberOfBond": "此 bond 的成员",
+    "bridgeOn": "<sub>桥接于 </sub><mono>{{name}}</mono>",
+    "anotherInterface": "另一个接口",
+    "bridgedBy": "桥接自"
+  },
+  "treeView": {
+    "collapse": "折叠 {{name}}",
+    "expand": "展开 {{name}}",
+    "copyHostname": "复制主机名 {{name}}",
+    "openNetwork": "打开网络 {{subnet}}",
+    "openTitle": "打开 {{name}}",
+    "edit": "编辑 {{name}}",
+    "vmsWhoseNode": "当前节点为 {{host}} 的 VM",
+    "nodes_one": "{{count}} 个节点",
+    "nodes_other": "{{count}} 个节点",
+    "anyOfAgg": "{{vms}} · HA，当前节点未知",
+    "head": {
+      "path": "站点 · 集群 · 节点 · VM",
+      "addresses": "地址",
+      "updated": "已更新"
+    },
+    "aria": "按站点、集群和节点划分的主机"
+  },
+  "inline": {
+    "noPlacement": "未记录部署位置。",
+    "openDetails": "打开详情",
+    "interfaces": "接口"
+  },
+  "toolbar": {
+    "view": "视图",
+    "tree": "树形",
+    "split": "分栏",
+    "expandAll": "全部展开",
+    "collapseAll": "全部折叠",
+    "compactRows": "紧凑行：每行一个地址",
+    "filterBySite": "按站点筛选",
+    "allSites": "所有站点",
+    "kind": "类型",
+    "integrationOwned": "集成托管"
+  },
+  "answer": {
+    "modeStatic": "静态",
+    "aHost": "一台主机",
+    "anAppliance": "一台设备",
+    "lagPorts": "端口 {{ports}}",
+    "addr": "<mono>{{ip}}</mono>",
+    "addrOn": "<mono>{{ip}}</mono>，位于 <sub>{{subnet}}</sub>",
+    "lease": "一个 DHCP 租约",
+    "leaseOn": "位于 <sub>{{subnet}}</sub> 的一个 DHCP 租约",
+    "via": "经由 <mono>{{name}}</mono>",
+    "viaBond": "经由 <mono>{{name}}</mono>（{{mode}}）",
+    "viaBondTo": "经由 <mono>{{name}}</mono>（{{mode}} 到 <mono>{{appliance}}</mono> {{ports}}）",
+    "viaCable": "经由 <mono>{{name}}</mono> 到 <mono>{{peer}}</mono>",
+    "viaWifi": "经由 <mono>{{name}}</mono>，Wi-Fi <mono>{{conn}}</mono>",
+    "viaBridge": "经由 <mono>{{name}}</mono>，桥接于 <mono>{{bridge}}</mono>",
+    "viaBridges_one": "经由 <mono>{{name}}</mono>，桥接于 {{count}} 个节点",
+    "viaBridges_other": "经由 <mono>{{name}}</mono>，桥接于 {{count}} 个节点",
+    "viaOn": "经由 <mono>{{name}}</mono>，位于 <mono>{{target}}</mono>",
+    "viaOnTo": "经由 <mono>{{name}}</mono>，位于 <mono>{{target}}</mono> 到 <mono>{{peer}}</mono>",
+    "noNode": "未记录节点",
+    "unknownNode": "未知节点",
+    "runsOn": "运行于 <mono>{{node}}</mono>",
+    "runsOnHa": "运行于 <mono>{{node}}</mono>（HA，可在 {{n}} 个节点上运行）",
+    "runsOnHaCluster": "运行于 <mono>{{node}}</mono>（HA，可在 <mono>{{cluster}}</mono> 的 {{n}} 个节点上运行）",
+    "runsOnAnyOf": "运行于 <warn>{{n}}</warn> 个节点中的任意一个，当前节点未知",
+    "runsOnAnyOfCluster": "运行于 <mono>{{cluster}}</mono> 的 <warn>{{n}}</warn> 个节点中的任意一个，当前节点未知",
+    "plusMore_one": "，另有 {{count}} 个地址",
+    "plusMore_other": "，另有 {{count}} 个地址",
+    "noInterfaces": "未记录接口",
+    "interfacesNoAddress_one": "{{count}} 个接口，无地址",
+    "interfacesNoAddress_other": "{{count}} 个接口，无地址",
+    "runsVms_one": "运行 {{count}} 台 VM",
+    "runsVms_other": "运行 {{count}} 台 VM",
+    "runsVmsHa_one": "运行 {{count}} 台 VM（另有 {{more}} 台可故障转移至此）",
+    "runsVmsHa_other": "运行 {{count}} 台 VM（另有 {{more}} 台可故障转移至此）",
+    "noAddress": "无地址",
+    "bridged": "已桥接",
+    "cabled": "已连线",
+    "onWifi": "使用 Wi-Fi",
+    "countVms_one": "VM",
+    "countVms_other": "VM",
+    "noSingleSite": "其网络未将其归入单一站点。"
+  },
+  "page": {
+    "showAllSites": "显示所有站点",
+    "loadError": "无法加载主机",
+    "emptyTitle": "暂无主机",
+    "emptyHint": "添加第一台主机，开始跟踪服务器、设备和虚拟机。",
+    "addHost": "添加主机",
+    "noHostsIn": "{{site}} 中无主机",
+    "noHostsInThisSite": "此站点中无主机",
+    "scopedHint": "列表范围限定为此站点，其他站点可能有主机。",
+    "siteGone": "此站点已不存在。",
+    "matchesNoun": "主机",
+    "noMatchHint": "没有符合这些筛选条件的内容。",
+    "clearFilters": "清除筛选",
+    "onlyUnplacedIn": "{{site}} 中无主机：仅有未放置的主机，它们会显示在所有范围中。",
+    "onlyUnplaced": "此站点中无主机：仅有未放置的主机，它们会显示在所有范围中。",
+    "noMatchHere": "此处没有符合这些筛选条件的内容。",
+    "nothingHere": "此处未记录任何内容。",
+    "showAllHosts": "显示所有主机",
+    "openSite": "打开站点",
+    "openInClusters": "在集群中打开"
+  },
+  "detailPage": {
+    "itsBridge": "其桥接",
+    "itsPeer": "其对端",
+    "editError": "无法打开编辑器：{{message}}",
+    "unknownError": "未知错误",
+    "portNotFound": "找不到此线缆的设备端口。",
+    "loadError": "无法加载此主机",
+    "printCluster": "集群 {{cluster}}",
+    "detachTitle": "分离 <mono>{{name}}</mono>？",
+    "disconnectTitle": "断开 <mono>{{name}}</mono>？",
+    "unplugBridge": "到 <mono>{{target}}</mono> 的桥接已移除。两端保留，仅移除连接。",
+    "unplugWifi": "到 <mono>{{target}}</mono> 的连接已移除。两端保留，仅移除连接。",
+    "unplugCable": "到 <mono>{{target}}</mono> 的线缆已移除。两端保留，仅移除链路。",
+    "detach": "分离",
+    "deleteTitle": "删除 <mono>{{name}}</mono>？",
+    "deleteBody": "这将永久移除该主机并<b>级联删除</b>其所有接口。此操作无法撤销。",
+    "deleteHost": "删除主机"
+  },
+  "connectBond": {
+    "noBond": "无 bond",
+    "title": "连接 bond",
+    "peer": "对端 bond",
+    "peerDescription_one": "{{count}} 个成员 · {{mode}}",
+    "peerDescription_other": "{{count}} 个成员 · {{mode}}",
+    "placeholder": "选择要连线的 bond",
+    "empty": "无兼容的 bond",
+    "hint": "成员两两连线；已连接的端点将被跳过。",
+    "created_one": "已创建 {{count}} 条线缆。",
+    "created_other": "已创建 {{count}} 条线缆。",
+    "createdSkipped_one": "已创建 {{count}} 条线缆，跳过 {{skipped}} 条。",
+    "createdSkipped_other": "已创建 {{count}} 条线缆，跳过 {{skipped}} 条。"
+  },
+  "bondForm": {
+    "mode": {
+      "static": "静态",
+      "active-backup": "主备"
+    },
+    "conflict": "此处已存在同名 bond。",
+    "editTitle": "编辑 bond",
+    "newTitle": "新建 bond",
+    "oneLink": "{{members}} 组成一条逻辑链路",
+    "nameAria": "Bond 名称",
+    "namePlaceholder": "例如 bond0 / lag1",
+    "modeLabel": "模式",
+    "modeAria": "Bond 模式",
+    "networkAria": "Bond 网络",
+    "ipAria": "Bond IP 地址",
+    "failoverOrder": "故障切换顺序",
+    "members": "成员",
+    "membersAria": "按顺序排列的 bond 成员",
+    "primary": "主用",
+    "backup": "备用 {{n}}",
+    "moveUp": "上移 {{name}}",
+    "moveDown": "下移 {{name}}",
+    "activeBackupHintIface": "第一个接口承载流量，其余按此顺序接管。",
+    "activeBackupHintPort": "第一个端口承载流量，其余按此顺序接管。",
+    "pairHint": "当 bond 与另一个 bond 连线时，成员按此顺序配对。",
+    "groupingIfaces_one": "将 <b>{{count}}</b> 个接口组合为一条逻辑链路。",
+    "groupingIfaces_other": "将 <b>{{count}}</b> 个接口组合为一条逻辑链路。",
+    "groupingPorts_one": "将 <b>{{count}}</b> 个端口组合为一条逻辑链路。",
+    "groupingPorts_other": "将 <b>{{count}}</b> 个端口组合为一条逻辑链路。",
+    "create": "创建 bond"
+  },
+  "connectIface": {
+    "mode": {
+      "appliance": "物理 — 设备端口",
+      "host": "物理 — 主机接口",
+      "bridge": "虚拟 — 网桥",
+      "wifi": "无线 — Wi-Fi"
+    },
+    "bridgedThisHost": "桥接至 · 此主机",
+    "bridgeParentNode": "虚拟网桥 · 父节点",
+    "noInterface": "无接口",
+    "title": "连接接口",
+    "type": "连接类型",
+    "selectAppliance": "选择设备",
+    "noAppliances": "无设备",
+    "selectPort": "选择空闲端口",
+    "noFreePorts": "此设备上没有空闲端口",
+    "applianceHint": "连接到设备端口的物理线缆。已连接的端口会被隐藏。",
+    "peerHost": "对端主机接口",
+    "selectHostIface": "选择主机接口",
+    "noFreeIfaces": "其他主机上没有空闲接口",
+    "hostHint": "连接到另一台主机接口的直接物理线缆。已连线的接口会被隐藏。",
+    "onlySite": "仅列出 {{site}}：线缆连接同一站点内的两个对象。",
+    "everySite": "其站点尚未记录，因此列出所有站点。",
+    "bridgeIface": "桥接接口",
+    "bridgePlaceholder": "桥接到主机接口",
+    "noBridgeVm": "此主机或其父节点上没有接口",
+    "noBridge": "此主机上没有其他接口",
+    "bridgeHintVm": "逻辑连接——桥接到此主机或父节点（例如 设备 → vmbr0 → vlan69）。",
+    "bridgeHint": "逻辑连接到此主机上的另一个接口（例如 vmbr0 → vlan69）。",
+    "wifiOf": "<mono>{{subnet}}</mono> 的 Wi-Fi",
+    "aps": "接入点",
+    "anyApHint": "加入此站点上任何广播该 Wi-Fi 的 AP。如果它只连接到其中部分 AP（位于两个 AP 之间的设备），请勾选它加入的那些。",
+    "onlyTheseAps_one": "仅加入已勾选的 AP。",
+    "onlyTheseAps_other": "仅加入这 {{count}} 个 AP。",
+    "noAp": "此网络所在站点上尚未记录任何广播该 Wi-Fi 的接入点。",
+    "notWifiNetwork": "<mono>{{subnet}}</mono> 不是某个 Wi-Fi 的网络。接口加入其所在网络的 Wi-Fi：请将该网络关联到某个 Wi-Fi，或将接口放到已关联 Wi-Fi 的网络上。",
+    "noNetwork": "此接口没有网络。接口加入其所在网络的 Wi-Fi：请先为其指定网络。"
+  },
+  "form": {
+    "optional": "（可选）",
+    "ipLabel": "IP 地址",
+    "ipInvalid": "必须是有效的 IPv4",
+    "selectNetworkFirst": "请先选择网络",
+    "networkFull": "没有空闲的静态地址——请手动输入 IP。",
+    "noNetwork": "无网络",
+    "noNetworks": "尚无网络——请先创建一个",
+    "saveChanges": "保存更改"
+  },
+  "ifaceForm": {
+    "addressing": {
+      "static": {
+        "label": "静态",
+        "hint": "由你分配地址"
+      },
+      "dhcp": {
+        "label": "DHCP",
+        "hint": "由网络上的服务器分配"
+      },
+      "none": {
+        "label": "无地址",
+        "hint": "桥接成员、uplink、trunk"
+      }
+    },
+    "conflict": "此网络中已存在使用该 IP 的接口。",
+    "context": "网络接口",
+    "editTitle": "编辑接口",
+    "newTitle": "新建接口",
+    "maxName": "最多 120 个字符",
+    "namePlaceholder": "例如 eth0——如果设备未标明则留空",
+    "assignedByDhcp": "由 DHCP 分配",
+    "macAria": "MAC 地址",
+    "taggedHint": "流量带有 VLAN 标签（802.1Q）到达。未打标签 / access 流量请关闭。",
+    "create": "创建接口"
+  },
+  "hostForm": {
+    "inline": {
+      "namePlaceholder": "接口名称（可选，例如 eth0）",
+      "nameAria": "接口 {{n}} 名称",
+      "removeAria": "移除接口 {{n}}",
+      "networkAria": "接口 {{n}} 网络",
+      "noNetworks": "尚无网络",
+      "addressingAria": "接口 {{n}} 地址配置",
+      "ipAria": "接口 {{n}} IP",
+      "nextFree": "下一个空闲：{{ip}}",
+      "macPlaceholder": "MAC（可选）",
+      "macAria": "接口 {{n}} MAC",
+      "taggedHint": "VLAN 标记（802.1Q）",
+      "taggedAria": "接口 {{n}} 已标记"
+    },
+    "siteMoveLost_one": "{{count}} 个其他接口将与其网络分离",
+    "siteMoveLost_other": "{{count}} 个其他接口将与其网络分离",
+    "anAp": "一个接入点",
+    "bridgedTo": "桥接到",
+    "node": "节点",
+    "unnamed": "未命名",
+    "partlySaved": "{{host}} 已保存，但并非所有接口都已保存。请修正被拒绝的接口并重新保存。",
+    "conflict": "具有此主机名的主机已存在。",
+    "editTitle": "编辑主机",
+    "newTitle": "新建主机",
+    "openPage": "打开页面",
+    "context": "一台机器及其接口",
+    "hostnameRequired": "主机名为必填项",
+    "maxHostname": "最多 64 个字符",
+    "labelsSuffix": "（可选，可选择一个或多个）",
+    "createLabel": "创建新标签",
+    "addLabel": "添加标签…",
+    "noLabels": "尚无标签",
+    "createCluster": "创建新集群",
+    "noCluster": "无集群",
+    "noClusters": "尚无集群 — 请先创建一个",
+    "type": "类型",
+    "virtualHint": "运行在虚拟机监控程序或容器上",
+    "physicalHint": "裸机",
+    "placementNodes": "部署位置节点",
+    "placementSuffix": "（可选，符合条件的 HA 节点）",
+    "noPhysical": "尚无物理主机 — 请创建一台以记录此 VM 的运行位置。",
+    "addPlacement": "添加部署位置节点…",
+    "noPhysicalAvailable": "没有可用的物理主机",
+    "primaryNode": "主节点",
+    "primaryHint": "此 VM 当前运行的节点；其他为故障转移候选。当 HA 决定时请留为未知。",
+    "unknownHa": "未知 / 由 HA 管理",
+    "bondN": "Bond {{n}}",
+    "addInterface": "添加接口",
+    "createNetworkFirst": "请先创建网络再添加接口。",
+    "noStaged": "尚无接口 — 添加一个以将此主机连接到网络。",
+    "loadingInterfaces": "正在加载接口…",
+    "noIfacesOnHost": "此主机上尚无接口",
+    "noIfacesAdded": "尚未添加接口",
+    "anotherHost": "另一台主机",
+    "selectIface": "选择 {{name}}",
+    "tagged": "已加标签",
+    "bondDeviceTitle": "此接口就是 bond 本身——其 IP 设置在 bond 上；移除该 bond 即可移除它。",
+    "bridgedToName": "已桥接到 {{name}}",
+    "removeBridge": "移除桥接",
+    "virtuallyConnected": "虚拟连接到 {{name}}",
+    "detachBridge": "解除桥接",
+    "notConnected": "未连接",
+    "deleteAria": "删除 {{name}}",
+    "bondPrimary": "主 <mono>{{name}}</mono>",
+    "editBondAria": "编辑 bond {{name}}",
+    "removeBondAria": "移除 bond {{name}}",
+    "preview": "预览",
+    "create": "创建主机",
+    "deleteIfaceTitle": "删除接口“{{name}}”？",
+    "deleteIfaceTitleBare": "删除接口？",
+    "deleteIfaceBodyIp": "接口 <mono>{{ip}}</mono> 将被永久移除。此操作无法撤销。",
+    "deleteIfaceBody": "该接口将被永久移除。此操作无法撤销。",
+    "deleteIface": "删除接口",
+    "removeBondTitle": "移除 bond“{{name}}”？",
+    "removeBondTitleBare": "移除 bond？",
+    "removeBondBody": "该 bond 将被移除，其接口将解除分组。这些接口上的线缆会保留。",
+    "removeBond": "移除 bond"
+  }
+}

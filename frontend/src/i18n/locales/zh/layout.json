@@ -1,0 +1,121 @@
+{
+  "errors": {
+    "unknown": "未知错误",
+    "unauthorized": "未授权",
+    "requestFailed": "请求失败，状态码 {{status}}"
+  },
+  "auth": {
+    "passwordLoginOidc": "OIDC 模式下不可使用密码登录",
+    "registrationOidc": "OIDC 模式下不可注册",
+    "signOutFailed": "你仍处于登录状态：退出登录失败。{{reason}}"
+  },
+  "offline": {
+    "banner": "无法连接 IPMaze：正在显示此设备上保存的副本。更改需要连接。",
+    "bannerAge": "无法连接 IPMaze：正在显示此设备上保存的副本<mono> {{ago}}</mono>。更改需要连接。"
+  },
+  "shell": {
+    "openMenu": "打开菜单",
+    "home": "IPMaze 首页",
+    "logoAlt": "IPMaze 标志",
+    "openSearch": "打开全局搜索",
+    "closeMenu": "关闭菜单"
+  },
+  "sidebar": {
+    "dashboard": "仪表盘",
+    "inventory": "清单",
+    "anonymous": "匿名",
+    "openSettings": "打开设置 — 当前登录身份为 {{user}}"
+  },
+  "roles": {
+    "admin": "Admin",
+    "manager": "Manager",
+    "viewer": "Viewer"
+  },
+  "tenantSwitcher": {
+    "switch": "切换工作区",
+    "manage": "管理工作区",
+    "create": "创建工作区",
+    "pendingBadge_one": "{{count}} 个待处理邀请",
+    "pendingBadge_other": "{{count}} 个待处理邀请",
+    "pendingItem_one": "待处理邀请 · {{count}}",
+    "pendingItem_other": "待处理邀请 · {{count}}",
+    "mfaLocked": "需要双重验证",
+    "mfaLockedHint": "此工作区要求双重验证。请在 设置 → 安全 中开启后再打开。"
+  },
+  "form": {
+    "optional": "（可选）"
+  },
+  "createTenant": {
+    "title": "新建工作区",
+    "context": "一个可邀请他人加入的共享工作区。你将成为它的首位 admin。"
+  },
+  "convertTenant": {
+    "title": "转换为工作区",
+    "context": "你的个人工作区",
+    "body": "将你的个人站点、网络、Wi-Fi、主机、接口、标签和集群<b>全部</b>移入一个新的共享工作区，你将成为其中的 admin。你的个人工作区将被清空。"
+  },
+  "noMatches": {
+    "title": "没有匹配的{{plural}}",
+    "clear": "清除筛选"
+  },
+  "notFound": {
+    "title": "未找到{{what}}",
+    "copy": "它可能已被删除、不在当前范围内，或链接已失效。"
+  },
+  "errorBoundary": {
+    "title": "出错了",
+    "body": "页面崩溃了。你可以重试，如果错误持续出现，可完全重新加载 IPMaze。",
+    "reload": "重新加载"
+  },
+  "timestamps": {
+    "created": "已创建",
+    "updated": "已更新"
+  },
+  "copy": {
+    "copied": "已复制到剪贴板",
+    "clickToCopy": "点击复制",
+    "clickToCopyKind": "点击复制{{kind}}",
+    "value": "值",
+    "copyKind": "复制{{kind}}",
+    "copyKindValue": "复制{{kind}} {{value}}",
+    "kindCopied": "已复制 {{kind}}",
+    "id": "id"
+  },
+  "search": {
+    "trigger": "输入 <kbd>/</kbd> 进行搜索",
+    "title": "全局搜索",
+    "placeholder": "搜索名称、地址、描述…",
+    "close": "关闭搜索",
+    "noMatches": "无匹配项。",
+    "startTyping": "开始输入以搜索。",
+    "navigate": "导航",
+    "open": "打开",
+    "results_one": "{{count}} 个结果",
+    "results_other": "{{count}} 个结果",
+    "wifis": "Wi-Fi",
+    "ownsIn": "拥有 <mono>{{ip}}</mono> · 位于 <mono>{{subnet}}</mono>",
+    "ownsPublicSubnet": "拥有 <mono>{{ip}}</mono> · 其公网子网",
+    "ownsPublicIp": "拥有 <mono>{{ip}}</mono> · 其公网 IP",
+    "holds": "持有 <mono>{{ip}}</mono>",
+    "holdsVlan": "持有 <mono>{{ip}}</mono> · VLAN {{vlan}}",
+    "vlan": "VLAN {{vlan}}",
+    "gateway": "网关 <mono>{{gateway}}</mono>",
+    "noManagementIp": "无管理 IP",
+    "hostKinds": {
+      "physical": "物理",
+      "virtual": "虚拟"
+    }
+  },
+  "readOnly": "只读（viewer 角色）",
+  "picker": {
+    "createNew": "新建",
+    "noItems": "无可用项目",
+    "allSelected": "已选中全部项目",
+    "noMatches": "无匹配项"
+  },
+  "reorder": {
+    "up": "上移 {{name}}",
+    "down": "下移 {{name}}",
+    "drag": "拖动以重新排序"
+  }
+}

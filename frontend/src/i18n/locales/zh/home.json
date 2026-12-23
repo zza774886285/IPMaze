@@ -1,0 +1,86 @@
+{
+  "title": "首页",
+  "gaps_one": "{{count}} 条记录不完整",
+  "gaps_other": "{{count}} 条记录不完整",
+  "counters": {
+    "notLoaded": "未加载",
+    "siteVpns_one": "{{count}} 个站点 VPN",
+    "siteVpns_other": "{{count}} 个站点 VPN",
+    "full": "{{count}} 个已满",
+    "noneFull": "无已满 · 最满 {{pct}}%",
+    "hostsLine": "{{physical}} 台物理 · {{vms}}",
+    "routers_one": "{{count}} 台路由器",
+    "routers_other": "{{count}} 台路由器",
+    "appliancesLine": "{{routers}} · {{sw}} 台交换机 · {{ap}} 个接入点",
+    "vipsLine": "位于 {{networks}}",
+    "clients_one": "已记录 {{count}} 个客户端",
+    "clients_other": "已记录 {{count}} 个客户端",
+    "meshes_one": "{{count}} 个 mesh",
+    "meshes_other": "{{count}} 个 mesh"
+  },
+  "failed": {
+    "line": "无法加载{{what}}。",
+    "what": {
+      "totals": "各站点合计",
+      "networks": "网络",
+      "usage": "网络使用情况",
+      "hosts": "主机",
+      "vips": "VIP",
+      "wifi": "Wi-Fi",
+      "addressSpace": "地址空间"
+    }
+  },
+  "space": {
+    "title": "地址空间",
+    "vlan": "VLAN {{vlan}}",
+    "columnUsage": " — {{static}} 个静态、{{leased}} 个 DHCP 客户端、{{pool}} 个租约空闲、{{usable}} 个中 {{free}} 个空闲",
+    "noNetworks": "无网络",
+    "segments": {
+      "static": "静态",
+      "leased": "DHCP 客户端",
+      "pool": "DHCP 池剩余",
+      "free": "空闲"
+    },
+    "staticFree": "空闲静态地址",
+    "leasesFree": "空闲 DHCP 租约",
+    "noStatic_one": "{{count}} 个网络在 DHCP 池之外已无空闲静态地址",
+    "noStatic_other": "{{count}} 个网络在 DHCP 池之外已无空闲静态地址"
+  },
+  "sitesTable": {
+    "link": "链路",
+    "tunnels": "隧道",
+    "hostsCell": "{{hosts}} · {{vms}} 台 VM",
+    "appliancesCell": "{{total}} · {{sw}} 台交换机 · {{ap}} 个接入点"
+  },
+  "roles": {
+    "unset": "未设置",
+    "title": "网络上的内容",
+    "right": "按角色划分的主机"
+  },
+  "map": {
+    "nets_one": "{{count}} 个网络",
+    "nets_other": "{{count}} 个网络",
+    "yourNetwork": "你的网络",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "legendVpn": "站点 VPN",
+    "legendOverlay": "Overlay",
+    "namesAndMore": "{{names}} +{{n}}",
+    "vpnCount_one": "{{count}} 个 VPN",
+    "vpnCount_other": "{{count}} 个 VPN",
+    "km": "{{km}} km",
+    "viewNearby": "附近 · {{n}}",
+    "viewAll": "所有站点 · {{n}}",
+    "outOfView_one": "{{count}} 个站点不在视野内",
+    "outOfView_other": "{{count}} 个站点不在视野内",
+    "showSites": "在地图上显示 {{names}}",
+    "view": "主页视图",
+    "viewMap": "地图",
+    "viewLogical": "逻辑",
+    "diagram": "站点及其之间的链路",
+    "links": "站点之间的链路",
+    "linkItem": "{{a}} 与 {{b}}：{{kind}}",
+    "unplaced_one": "{{count}} 个站点没有位置",
+    "unplaced_other": "{{count}} 个站点没有位置"
+  }
+}

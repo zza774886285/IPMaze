@@ -1,0 +1,61 @@
+{
+  "page": {
+    "loadError": "无法加载清单",
+    "intro": "清单中仅记录了一半的内容。此处与网络本身无关。",
+    "emptyTitle": "没有需要补全的内容",
+    "emptyDescription": "每台主机、设备和 Wi-Fi 都已具备其他页面所需的信息。",
+    "showAll": "显示全部 {{n}}"
+  },
+  "units": {
+    "macs_one": "{{count}} 个 MAC",
+    "macs_other": "{{count}} 个 MAC",
+    "wifis_one": "{{count}} 个 Wi-Fi",
+    "wifis_other": "{{count}} 个 Wi-Fi"
+  },
+  "checks": {
+    "hostSite": {
+      "title": "未归属站点的主机",
+      "why": "未出现在任何按站点划分的视图中：首页、各站点以及 ?site= 范围。"
+    },
+    "vmPlacement": {
+      "title": "未归属节点的 VM",
+      "why": "无人记录其运行位置。有节点但无当前节点的 VM 不算缺口。"
+    },
+    "staticNoIp": {
+      "title": "无地址的静态接口",
+      "why": "静态但无 IP：不会被预留、发布或按地址查找。"
+    },
+    "hostNoAddress": {
+      "title": "无地址的主机",
+      "why": "既无静态 IP 也无 DHCP 接口：MazeDNS、各清单和按 IP 搜索都会跳过它们。"
+    },
+    "physicalUnconnected": {
+      "title": "无连接的物理主机",
+      "why": "未记录线缆和 Wi-Fi：布线视图和路径在此中断。"
+    },
+    "sharedMac": {
+      "title": "两台主机使用相同 MAC",
+      "why": "MAC 在 schema 中并不唯一，因此复制粘贴失误永远不会被拒绝。"
+    },
+    "applianceMgmt": {
+      "title": "无管理 IP 的设备",
+      "why": "未发布，无法按地址查找。"
+    },
+    "wifiNoSite": {
+      "title": "未关联任何站点的 Wi-Fi",
+      "why": "没有网络使用它，也没有 AP 广播它：它不会出现在任何站点中。"
+    }
+  },
+  "detail": {
+    "noNetworkInterface": "网络上没有接口",
+    "onlyOverlay": "仅在 overlay 网络上",
+    "networksAtSites_one": "位于 {{count}} 个站点的网络",
+    "networksAtSites_other": "位于 {{count}} 个站点的网络",
+    "noEligibleNode": "没有符合条件的节点",
+    "noInterfaces": "未记录接口",
+    "noIpNoDhcp": "无 IP，无 DHCP",
+    "noCableNoWifi": "无线缆，无 Wi-Fi",
+    "noManagementIp": "无管理 IP",
+    "noNetworkNoAp": "无网络，无 AP"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "vip": "VIP",
+  "count_one": "{{count}} 个 VIP",
+  "count_other": "{{count}} 个 VIP",
+  "vlan": "VLAN {{vlan}}",
+  "listLabel": "VIP 列表",
+  "page": {
+    "loadError": "无法加载 VIP",
+    "delete": {
+      "title": "删除 <mono>{{name}}</mono>？",
+      "description": "这将从所属网络中移除 <mono>{{ip}}</mono>。集群及其主机不受影响。此操作无法撤销。",
+      "confirm": "删除 VIP"
+    }
+  },
+  "form": {
+    "editTitle": "编辑 VIP",
+    "newTitle": "新建 VIP",
+    "newContext": "单个网络上的浮动地址",
+    "hostname": "主机名",
+    "hostnameRequired": "主机名为必填项",
+    "maxLength": "最多 {{max}} 个字符",
+    "optional": "（可选）",
+    "networkRequired": "网络为必填项",
+    "createNetwork": "创建新网络",
+    "selectNetwork": "选择网络",
+    "noNetworks": "尚无网络 — 请先创建一个",
+    "outsideAll": "该 IP 不属于任何现有网络。",
+    "ip": "IP 地址",
+    "ipRequired": "IP 为必填项",
+    "ipPattern": "必须是有效的 IPv4",
+    "macAria": "MAC 地址",
+    "createCluster": "创建新集群",
+    "noCluster": "无集群",
+    "noClusters": "尚无集群 — 请先创建一个",
+    "saveChanges": "保存更改",
+    "create": "创建 VIP"
+  },
+  "detail": {
+    "select": "选择 VIP",
+    "back": "返回 VIP 列表",
+    "fromNetwork": "来自其网络",
+    "noSite": "无站点",
+    "canHold_one": "{{count}} 台主机可承载它",
+    "canHold_other": "{{count}} 台主机可承载它",
+    "notTied": "未绑定到单个",
+    "recorded": "已记录",
+    "noneRecorded": "未记录",
+    "heldBy": "承载者",
+    "membersOf": "{{cluster}} 中在 {{subnet}} 上有地址的成员",
+    "notTiedLong": "未绑定到集群：此处无法确定哪些主机承载它。请选择其集群以列出这些主机。",
+    "noMember": "<chip></chip> 中没有成员在此网络上有地址。",
+    "othersNoAddress_one": "{{cluster}} 中另有 {{count}} 个成员在此网络上没有地址。",
+    "othersNoAddress_other": "{{cluster}} 中另有 {{count}} 个成员在此网络上没有地址。",
+    "onMap": "在地址映射上",
+    "openInNetworks": "在“网络”中打开",
+    "hostKinds": {
+      "physical": "物理",
+      "virtual": "虚拟"
+    },
+    "legend": {
+      "this": "此 VIP",
+      "holders": "可容纳它的主机",
+      "others": "其他 VIP",
+      "gateway": "网关",
+      "reserved": "已预留"
+    }
+  },
+  "list": {
+    "add": "添加 VIP",
+    "filterSite": "按站点筛选",
+    "allSites": "所有站点",
+    "noneInSite": "{{site}} 中没有 VIP",
+    "noneInThisSite": "此站点中没有 VIP",
+    "noneOnSite": "此站点的网络中没有 VIP",
+    "siteGone": "此站点已不存在",
+    "showAllSites": "显示所有站点",
+    "empty": "暂无 VIP"
+  }
+}
